@@ -1,0 +1,18 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 750' width='600' height='750'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#F5EFE6'/>
+      <stop offset='100%' stop-color='#E8DCC8'/>
+    </linearGradient>
+  </defs>
+  <rect width='600' height='750' fill='url(#bg)'/>
+  <rect x='18' y='18' width='564' height='714' rx='12' fill='none' stroke='#B5654A' stroke-opacity='0.35' stroke-width='1.5'/>
+  <g transform='translate(300, 355)' fill='none' stroke='#6B7A4F' stroke-width='1.8' stroke-linecap='round'>
+    <path d='M0 24 C0 4, 0 -16, 0 -30'/>
+    <path d='M0 6 C-14 2, -22 -8, -16 -18 C-8 -16, -2 -6, 0 6 Z' fill='#6B7A4F' fill-opacity='0.14'/>
+    <path d='M0 -4 C14 -8, 22 -18, 16 -28 C8 -26, 2 -16, 0 -4 Z' fill='#6B7A4F' fill-opacity='0.14'/>
+    <circle cx='0' cy='-34' r='4' fill='#B5654A' fill-opacity='0.45' stroke='#B5654A'/>
+  </g>
+  <text x='300' y='409' text-anchor='middle' font-family='Georgia, serif' font-size='22' fill='#4A3728'>Anisa Putri</text>
+  <text x='300' y='435' text-anchor='middle' font-family='sans-serif' font-size='13' fill='#2F2A26' opacity='0.65'>Foto Mempelai Wanita (Placeholder)</text>
+</svg>

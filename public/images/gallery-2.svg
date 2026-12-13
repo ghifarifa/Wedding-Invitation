@@ -1,0 +1,18 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 1000' width='800' height='1000'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#F5EFE6'/>
+      <stop offset='100%' stop-color='#E8DCC8'/>
+    </linearGradient>
+  </defs>
+  <rect width='800' height='1000' fill='url(#bg)'/>
+  <rect x='18' y='18' width='764' height='964' rx='12' fill='none' stroke='#6B7A4F' stroke-opacity='0.35' stroke-width='1.5'/>
+  <g transform='translate(400, 480)' fill='none' stroke='#6B7A4F' stroke-width='1.8' stroke-linecap='round'>
+    <path d='M0 24 C0 4, 0 -16, 0 -30'/>
+    <path d='M0 6 C-14 2, -22 -8, -16 -18 C-8 -16, -2 -6, 0 6 Z' fill='#6B7A4F' fill-opacity='0.14'/>
+    <path d='M0 -4 C14 -8, 22 -18, 16 -28 C8 -26, 2 -16, 0 -4 Z' fill='#6B7A4F' fill-opacity='0.14'/>
+    <circle cx='0' cy='-34' r='4' fill='#6B7A4F' fill-opacity='0.45' stroke='#6B7A4F'/>
+  </g>
+  <text x='400' y='534' text-anchor='middle' font-family='Georgia, serif' font-size='22' fill='#4A3728'>Galeri 2</text>
+  <text x='400' y='560' text-anchor='middle' font-family='sans-serif' font-size='13' fill='#2F2A26' opacity='0.65'>Foto Prewedding (Placeholder)</text>
+</svg>
